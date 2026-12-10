@@ -17,6 +17,10 @@
 
 | **ID** | **DESCRIÇÃO**                                                                           | **ESTADO** |
 | ------ | --------------------------------------------------------------------------------------- | ---------- |
-| 36     |                                                                                         | ⏳         |
+| 36     | Criar diagramas para o estado da arte                                                   | ⏳         |
+| 36     | Atualizar arquitetura                                                                   | ⏳         |
+| 36     | Pesquisar sobre soluções comerciais                                                     | ⏳         |
 
 ### Notas Adicionais
+
+Foi planeado o desenvolvimento do sistema e continuada a escrita do estado da arte, com foco nas tecnologias de suporte e nos sistemas relacionados. Foi também preparada a apresentação do Sprint 3.
